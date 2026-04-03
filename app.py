@@ -1,2 +1,3 @@
-print('hello from MLops demo')
-print('This is a critical fix')
+print('hello from main branch with critical fix')
+print('hello from feature1 branch with new feature')
+print('both changes merged')
